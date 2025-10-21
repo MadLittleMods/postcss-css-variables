@@ -1,0 +1,24 @@
+:root {
+  --translate-x: 0;
+  --translate-y: 0;
+  --rotate: 0deg;
+  --skew-x: 0deg;
+  --skew-y: 0deg;
+  --scale-x: 1;
+  --scale-y: 1;
+}
+
+@media (max-width: 500px) {
+  .modal {
+    --translate-y: 100%;
+    transform: translate(var(--translate-x), var(--translate-y)) rotate(var(--rotate)) skewX(var(--skew-x)) skewY(var(--skew-y)) scaleX(var(--scale-x)) scaleY(var(--scale-y));
+  }
+
+  .drawer {
+    position: fixed;
+    --translate-y: -100%;
+    transform: translate(var(--translate-x), var(--translate-y)) rotate(var(--rotate)) skewX(var(--skew-x)) skewY(var(--skew-y)) scaleX(var(--scale-x)) scaleY(var(--scale-y));
+    transition: transform 0.3s ease;
+  }
+}
+

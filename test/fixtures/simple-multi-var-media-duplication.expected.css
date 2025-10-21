@@ -1,0 +1,6 @@
+@media (max-width: 500px) {
+  .card {
+    box-shadow: 0px 8px 4px rgba(0, 0, 0, 0.1);
+  }
+}
+

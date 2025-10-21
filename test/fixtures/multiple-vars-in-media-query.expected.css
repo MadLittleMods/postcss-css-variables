@@ -1,0 +1,12 @@
+@media (max-width: 500px) {
+  .modal {
+    transform: translate(0, 100%) rotate(0deg) skewX(0deg) skewY(0deg) scaleX(1) scaleY(1);
+  }
+
+  .drawer {
+    position: fixed;
+    transform: translate(0, -100%) rotate(0deg) skewX(0deg) skewY(0deg) scaleX(1) scaleY(1);
+    transition: transform 0.3s ease;
+  }
+}
+
