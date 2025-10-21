@@ -383,4 +383,15 @@ describe("postcss-css-variables", function() {
       "remove-nested-empty-rules-after-variable-collection"
     );
   });
+
+  describe("bug fixes", function() {
+    test(
+      "should not duplicate media query blocks when resolving multiple variables (simple case)",
+      "simple-multi-var-media-duplication"
+    );
+    test(
+      "should not duplicate media query blocks when resolving multiple variables in same property",
+      "multiple-vars-in-media-query"
+    );
+  });
 });

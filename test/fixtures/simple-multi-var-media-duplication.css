@@ -1,0 +1,13 @@
+:root {
+  --shadow-x: 0px;
+  --shadow-y: 2px;
+  --shadow-blur: 4px;
+}
+
+@media (max-width: 500px) {
+  .card {
+    --shadow-y: 8px;
+    box-shadow: var(--shadow-x) var(--shadow-y) var(--shadow-blur) rgba(0, 0, 0, 0.1);
+  }
+}
+
