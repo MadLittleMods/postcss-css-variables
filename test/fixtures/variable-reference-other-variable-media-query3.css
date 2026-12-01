@@ -1,0 +1,16 @@
+@media screen and (min-width: 500px) {
+	:root {
+		--defaultFontSize: 2.8vw;
+		--specialFontSize: var(--defaultFontSize);
+	}
+}
+
+@media screen and (min-width: 600px) {
+	:root {
+		--defaultFontSize: 3.8vw;
+	}
+}
+
+body {
+	font-size: var(--specialFontSize);
+}
