@@ -1,0 +1,17 @@
+body {
+	font-size: undefined;
+}
+
+@media screen and (min-width: 600px) {
+
+	body {
+		font-size: 3.8vw;
+	}
+}
+
+@media screen and (min-width: 500px) {
+
+	body {
+		font-size: 2.8vw;
+	}
+}

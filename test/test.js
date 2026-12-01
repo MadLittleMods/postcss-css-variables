@@ -217,6 +217,10 @@ describe("postcss-css-variables", function() {
     "should work with local variables that reference other variables with at-rule changing the value",
     "variable-reference-other-variable-media-query2"
   );
+  test(
+    "should work with variables declared in at-rules that reference variables changed in other at-rules without duplicating rules. See issue #105",
+    "variable-reference-other-variable-media-query3"
+  );
 
   test(
     "should work with variables that try to self reference",
